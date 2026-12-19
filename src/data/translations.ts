@@ -214,6 +214,7 @@ export const UI_COPY = {
     },
   },
   footer: {
+    copyright: { ar: '© Hala Radwan. All rights reserved.', en: '© Hala Radwan. All rights reserved.' },
     note: {
       ar: 'المحتوى العلمي والاختبارات والأسئلة المتكررة مستندة إلى كتاب سلاح التلميذ – تكنولوجيا المعلومات والاتصالات – الصف الرابع الابتدائي (الفصل الدراسي الأول).',
       en: 'Curriculum content, exams, and repeated questions are based on the Grade 4 First Term ICT textbook reference (Selah El Telmeez).',
