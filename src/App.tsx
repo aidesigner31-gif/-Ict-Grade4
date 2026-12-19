@@ -345,6 +345,9 @@ export default function App() {
               : 'Bito, the AI tutor, is unavailable on this version because it needs a separate server.'}
           </p>}
           <p dir="ltr" className="mt-2 text-[11px] font-bold text-[#6e527a]">
+            {t(UI_COPY.footer.academy, lang)}
+          </p>
+          <p dir="ltr" className="mt-1 text-[11px] font-bold text-[#6e527a]">
             {t(UI_COPY.footer.copyright, lang)}
           </p>
         </div>
