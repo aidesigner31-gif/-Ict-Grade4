@@ -13,6 +13,7 @@ import {
 import { AppState, LessonProgress, ViewMode } from './types/academy';
 import { LESSONS } from './data/lessons';
 import { EXAM_PAPERS, GLOSSARY_ITEMS } from './data/exams';
+import { GAMES_CATALOG } from './data/games';
 import { UI_COPY, t } from './data/translations';
 import {
   DEFAULT_APP_STATE,
@@ -27,6 +28,7 @@ import { LessonView } from './components/LessonView';
 import { GamesCenterView } from './components/GamesCenterView';
 import { FinalExamsView } from './components/FinalExamsView';
 import { SmartTutorWidget } from './components/SmartTutorWidget';
+import { WelcomeView } from './components/WelcomeView';
 
 const staticPages = import.meta.env.MODE === 'github-pages';
 
@@ -35,6 +37,7 @@ export default function App() {
   const [confirmingReset, setConfirmingReset] = useState(false);
   const [quickGameId, setQuickGameId] = useState<number | null>(null);
   const [quickLessonFilterId, setQuickLessonFilterId] = useState<number | null>(null);
+  const [entered, setEntered] = useState(false);
 
   // Sync HTML lang/dir whenever language changes
   useEffect(() => {
@@ -163,6 +166,20 @@ export default function App() {
 
   return (
     <div className="min-h-screen flex flex-col bg-[#fef7ff] text-[#2e1a28]">
+      {!entered && (
+        <WelcomeView
+          lang={lang}
+          lessonsCount={LESSONS.length}
+          examsCount={EXAM_PAPERS.length}
+          gamesCount={GAMES_CATALOG.length}
+          onToggleLang={toggleLanguage}
+          onEnter={() => {
+            playSfx('win', state.soundEnabled);
+            setEntered(true);
+          }}
+        />
+      )}
+
       {/* Top Header */}
       <header className="sticky top-0 z-40 bg-[#fef7ff]/95 border-b-2 border-[#2e1a28]/10">
         <div className="max-w-[1400px] mx-auto px-4 sm:px-6 py-3 space-y-2.5">
