@@ -214,7 +214,6 @@ export const UI_COPY = {
     },
   },
   footer: {
-    academy: { ar: 'Edu Design Academy', en: 'Edu Design Academy' },
     copyright: { ar: '© Hala Radwan. All rights reserved.', en: '© Hala Radwan. All rights reserved.' },
     note: {
       ar: 'المحتوى العلمي والاختبارات والأسئلة المتكررة مستندة إلى كتاب سلاح التلميذ – تكنولوجيا المعلومات والاتصالات – الصف الرابع الابتدائي (الفصل الدراسي الأول).',
