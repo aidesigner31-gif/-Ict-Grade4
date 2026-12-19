@@ -161,7 +161,7 @@ export interface ExamScoreRecord {
   completedAt: string;
 }
 
-export type ViewMode = 'world' | 'lessons' | 'games' | 'exams';
+export type ViewMode = 'world' | 'lessons' | 'games' | 'exams' | 'review';
 
 export interface AppState {
   lang: Language;

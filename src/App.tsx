@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import {
   BookOpen,
+  ClipboardList,
   Gamepad2,
   Globe2,
   GraduationCap,
@@ -27,6 +28,7 @@ import { World3DView } from './components/World3DView';
 import { LessonView } from './components/LessonView';
 import { GamesCenterView } from './components/GamesCenterView';
 import { FinalExamsView } from './components/FinalExamsView';
+import { FinalReviewView } from './components/FinalReviewView';
 import { SmartTutorWidget } from './components/SmartTutorWidget';
 import { WelcomeView } from './components/WelcomeView';
 
@@ -268,6 +270,7 @@ export default function App() {
               { id: 'lessons' as ViewMode, label: UI_COPY.navLessons, icon: BookOpen, accent: 'bg-[#7c52aa]' },
               { id: 'games' as ViewMode, label: UI_COPY.navGames, icon: Gamepad2, accent: 'bg-[#c2207f]' },
               { id: 'exams' as ViewMode, label: UI_COPY.navExams, icon: GraduationCap, accent: 'bg-[#e3a018]' },
+              { id: 'review' as ViewMode, label: UI_COPY.navReview, icon: ClipboardList, accent: 'bg-[#0f8a5f]' },
             ]).map((item) => {
               const Icon = item.icon;
               const active = state.currentView === item.id;
@@ -338,6 +341,10 @@ export default function App() {
             onReward={handleReward}
             onSfx={handleSfx}
           />
+        )}
+
+        {state.currentView === 'review' && (
+          <FinalReviewView lang={lang} onSfx={handleSfx} />
         )}
 
         {state.currentView === 'exams' && (
