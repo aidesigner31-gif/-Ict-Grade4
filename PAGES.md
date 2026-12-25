@@ -21,3 +21,14 @@ The base path must match the repository name exactly. Build with:
     PAGES_REPO='<repo-name>' node scripts/build-github-pages.mjs
 
 `PAGES_REPO` defaults to `Ict-Grade4`. If the repository is named with dashes such as `-Ict-Grade4-`, the base becomes `/-Ict-Grade4-/` and the bundle must be rebuilt before pushing, otherwise the page loads blank.
+
+## الشرح الصوتي (اسمع الشرح) — تجربة على رابعة
+- زرار «اسمع الشرح» في صفحة الدرس (تحت كارت الدرس): تشغيل/إيقاف، شريط تقدم مع السحب، «من الأول»، وبيعيد من آخر نقطة وقف عندها الطالب (محفوظة في المتصفح).
+- الملفات: `public/audio/lesson-XX.mp3` (mp3 مونو ٦٤ kbps) → البناء بينسخها لـ `audio/` في جذر النشر، والمسار في الصفحة `/<repo>/audio/...`. مفيش أي خدمة خارجية.
+- تسجيل الدروس في `src/data/lessonAudio.ts` (معرّف الدرس → اسم الملف). الدرس اللي مش مسجّل مش بيظهر له زرار.
+- الجاهز دلوقتي: الدرس ١ برابعة (`audio/lesson-01.mp3`، ٦:١٥ دقيقة، ٤٢ فقرة بفواصل ٠٫٤ ث/٠٫٧ ث).
+
+## خلط الأسئلة والاختيارات (shuffle)
+- في الاختبارات النهائية والمراجعة النهائية واختبار الدرس: ترتيب الأسئلة + ترتيب الاختيارات بيتغيّر كل محاولة (`src/utils/shuffle.ts`).
+- التصحيح ما اتغيّرش: `q.ans` / `item.answer` فاضلين فهرس الاختيار الأصلي في الداتا، والاختيار المعروض بيرجع لفهرسه الأصلي قبل المقارنة. نصوص الأسئلة والإجابات ما اتلمستش.
+- سؤال صح/خطأ اختياراته ثابتة (صح/خطأ مش قائمة اختيارات).
