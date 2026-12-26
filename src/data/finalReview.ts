@@ -2,6 +2,7 @@ export interface ReviewTfItem { n: number; text: string; en: string; answer: boo
 export interface ReviewMcqItem { n: number; q: string; en: string; opts: string[]; optsEn: string[]; answer: number; }
 
 export const REVIEW_TF: ReviewTfItem[] = [
+
   { n: 1, text: "يستخدم نظام تحديد المواقع العالمي (GPS) لتحديد الأماكن التي تريد الذهاب إليها.", en: "The Global Positioning System (GPS) is used to identify the places you want to go to.", answer: true },
   { n: 2, text: "يستخدم الرادار المخترق للأرض GPR لاكتشاف الأجسام المدفونة تحت الأرض.", en: "Ground-Penetrating Radar (GPR) is used to detect objects buried under the ground.", answer: true },
   { n: 3, text: "يعتمد السائح في السفر على جهاز الرادار المخترق للأرض لتحديد الأماكن المختلفة.", en: "A tourist relies on the ground-penetrating radar device when travelling to identify different places.", answer: false },
@@ -15,7 +16,7 @@ export const REVIEW_TF: ReviewTfItem[] = [
   { n: 11, text: "تقوم وحدة المعالجة المركزية بمعالجة البيانات و إرسالها لنظام التشغيل لعرضها على شاشة عرض الكمبيوتر.", en: "The central processing unit processes the data and sends it to the operating system to display it on the computer screen.", answer: true },
   { n: 12, text: "يعتبر برنامج معالج الكلمات Microsoft Word من البرمجيات.", en: "The word processing program Microsoft Word is software.", answer: true },
   { n: 13, text: "نظام التشغيل يرسل البيانات إلى وحدة المعالجة المركزية CPU لمعالجتها.", en: "The operating system sends the data to the central processing unit CPU for processing.", answer: true },
-  { n: 14, text: "التكنولوجيا المساعدة تكنولوجيا تساعد ذوي الهمم من استكشاف الأماكن حول العالم.", en: "Assistive technology is technology that helps people of determination explore places around the world.", answer: true },
+  { n: 14, text: "التكنولوجيا المساعدة هي نوع خاص من التكنولوجيا يساعد ذوي الاحتياجات الخاصة على أداء المهام التي يجدون صعوبة في القيام بها.", en: "Assistive technology is a special type of technology that helps people with special needs perform tasks they find difficult.", answer: true },
   { n: 15, text: "برمجيات تكبير الشاشة تمكن الأشخاص ضعاف السمع من التفاعل مع جهاز الكمبيوتر.", en: "Screen magnification software enables people with hearing impairments to interact with the computer.", answer: false },
   { n: 16, text: "تمكن الأدوات الرياضية المساعدة الأشخاص الذين فقدوا أحد أطرافهم من تسلق الجبال.", en: "Sports assistive tools enable people who have lost a limb to climb mountains.", answer: true },
   { n: 17, text: "تسمح برمجيات التواصل البديلة ضعاف البصر بالتفاعل مع الكمبيوتر.", en: "Alternative communication software allows people with visual impairments to interact with the computer.", answer: false },
@@ -74,6 +75,7 @@ export const REVIEW_TF: ReviewTfItem[] = [
   { n: 70, text: "يمكن استخدام برنامج العروض التقديمية لعمل عرض تقديمي على شكل كتاب.", en: "Presentation software can be used to make a presentation in the form of a book.", answer: true },
   { n: 71, text: "لا يسمح برنامج العروض التقديمية من عمل ملصقات إعلانية بالوان زاهية.", en: "Presentation software does not allow making advertising posters in bright colours.", answer: false },
   { n: 72, text: "يعتبر برنامج العروض التقديمية طريق ممتعة لعرض أفكار الآخرين.", en: "Presentation software is considered a fun way to present other people's ideas.", answer: true },
+
 ];
 
 export const REVIEW_MCQ: ReviewMcqItem[] = [
@@ -105,7 +107,7 @@ export const REVIEW_MCQ: ReviewMcqItem[] = [
   { n: 26, q: ".................... هي نوع خاص من التكنولوجيا المصممة لمساعدة ذوي الهمم.", en: ".................... is a special type of technology designed to help people of determination.", opts: ["البرامج", "أجهزة الكمبيوتر", "التكنولوجيا المساعدة", "التطبيقات"], optsEn: ["Programs", "Computers", "Assistive technology", "Applications"], answer: 2 },
   { n: 27, q: "تمكن .................... الأشخاص الذين فقدوا أحد أطرافهم من ممارسة الرياضة.", en: ".................... enables people who have lost a limb to practise sport.", opts: ["الأطراف الصناعية", "سماعات الأذن", "جهاز الكمبيوتر", "برمجيات تكبير الشاشة"], optsEn: ["Prosthetic limbs", "Earphones", "The computer", "Screen magnification software"], answer: 0 },
   { n: 28, q: "يمكنك حل مشكلة توقف الشاشة عن عرض المعلومات بالضغط على مفاتيح .................... معا.", en: "You can solve the problem of the screen not displaying information by pressing the .................... keys together.", opts: ["Alt+F8", "F9 + Ctrl", "Del + Tab + Shift", "Del + Alt+ Ctrl"], optsEn: ["Alt+F8", "F9 + Ctrl", "Del + Tab + Shift", "Del + Alt+ Ctrl"], answer: 3 },
-  { n: 29, q: "من الحلول المقترحة لحل مشكلة عدم التمكن من الكتابة باستخدام لوحة المفاتيح ....................", en: "Among the suggested solutions to the problem of not being able to type with the keyboard is ....................", opts: ["التأكد من توصيل الطابعة", "التأكد من توصيل كابل لوحة المفاتيح", "تغيير فأرة التحكم"], optsEn: ["Making sure the printer is connected", "Making sure the keyboard cable is connected", "Changing the mouse"], answer: 1 },
+  { n: 29, q: "من الحلول المقترحة لحل مشكلة عدم التمكن من الكتابة باستخدام لوحة المفاتيح ....................", en: "Among the suggested solutions to the problem of not being able to type with the keyboard is ....................", opts: ["التأكد من توصيل الطابعة", "التأكد من توصيل كابل لوحة المفاتيح", "تغيير فأرة التحكم", "التأكد من توصيل السماعات"], optsEn: ["Making sure the printer is connected", "Making sure the keyboard cable is connected", "Changing the mouse", "Making sure the speakers are connected"], answer: 1 },
   { n: 30, q: "لا يمكن العثور على ملف تم إنزاله من الإنترنت لذلك نبحث عنه في مجلد ....................", en: "You cannot find a file downloaded from the internet, so you search for it in the .................... folder.", opts: ["Download", "pictures", "documents", "desktop"], optsEn: ["Download", "pictures", "documents", "desktop"], answer: 0 },
   { n: 31, q: "عدم التمكن من فتح تطبيق ما يتم حل المشكلة من خلال ....................", en: "Not being able to open an application is solved by ....................", opts: ["إستبدال الطابعة", "إلغاء تثبيت التطبيق و إعادة تثبيته", "تجاهل المشكلة", "استبدال لوحة المفاتيح"], optsEn: ["Replacing the printer", "Uninstalling the application and reinstalling it", "Ignoring the problem", "Replacing the keyboard"], answer: 1 },
   { n: 32, q: "في حالة استمرار العطل في البرامج فإنه يمكنك ....................", en: "If the fault in the programs continues, you can ....................", opts: ["ترك الجهاز مفتوح", "استبدال لوحة المفاتيح", "طلب المساعدة من أحد أفراد الأسرة", "استبدال الفأرة"], optsEn: ["Leave the device on", "Replace the keyboard", "Ask one of your family members for help", "Replace the mouse"], answer: 2 },
